@@ -106,6 +106,7 @@ async def test_playwright_mock_success_extraction():
     mock_pw_cm.__aexit__.return_value = None
 
     with (
+        patch("src.tools.playwright_scraper.settings.PLAYWRIGHT_WS_ENDPOINT", None),
         patch("playwright.async_api.async_playwright", return_value=mock_pw_cm),
         patch("playwright_stealth.Stealth.apply_stealth_async", new=AsyncMock()),
     ):
@@ -152,6 +153,7 @@ async def test_playwright_mock_spa_dom_eval_fallback():
     mock_pw_cm.__aexit__.return_value = None
 
     with (
+        patch("src.tools.playwright_scraper.settings.PLAYWRIGHT_WS_ENDPOINT", None),
         patch("playwright.async_api.async_playwright", return_value=mock_pw_cm),
         patch("playwright_stealth.Stealth.apply_stealth_async", new=AsyncMock()),
         patch("trafilatura.extract", return_value=None),
@@ -188,6 +190,7 @@ async def test_playwright_mock_cloudflare_challenge_blocked():
     mock_pw_cm.__aexit__.return_value = None
 
     with (
+        patch("src.tools.playwright_scraper.settings.PLAYWRIGHT_WS_ENDPOINT", None),
         patch("playwright.async_api.async_playwright", return_value=mock_pw_cm),
         patch("playwright_stealth.Stealth.apply_stealth_async", new=AsyncMock()),
     ):
@@ -213,7 +216,10 @@ async def test_playwright_timeout_handling():
     mock_pw_cm.__aenter__.return_value = mock_playwright_instance
     mock_pw_cm.__aexit__.return_value = None
 
-    with patch("playwright.async_api.async_playwright", return_value=mock_pw_cm):
+    with (
+        patch("src.tools.playwright_scraper.settings.PLAYWRIGHT_WS_ENDPOINT", None),
+        patch("playwright.async_api.async_playwright", return_value=mock_pw_cm),
+    ):
         client = PlaywrightScraperClient(timeout=4.0)
         doc = await client.read_url("https://very-slow-site.com")
 
