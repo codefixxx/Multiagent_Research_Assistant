@@ -1,4 +1,4 @@
-# Autonomous Multi-Agent Research Assistant
+ye# Autonomous Multi-Agent Research Assistant
 
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
 [![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-orange.svg)](https://github.com/langchain-ai/langgraph)
@@ -38,9 +38,9 @@ Built specifically to eliminate the critical failure modes of conventional AI ag
 
 ## Product Launch Demo
 
-<video src="docs/demo/launch-demo.webm" controls muted loop playsinline width="100%"></video>
+![Product Launch Demo](docs/demo/launch-demo.gif)
 
-> If your Markdown viewer does not render inline video, [open `docs/demo/launch-demo.webm`](docs/demo/launch-demo.webm) directly.
+> Full 1080p WebM version for portfolio embeds: [`docs/demo/launch-demo.webm`](docs/demo/launch-demo.webm)
 
 ---
 
