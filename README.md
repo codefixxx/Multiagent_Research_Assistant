@@ -38,9 +38,7 @@ Built specifically to eliminate the critical failure modes of conventional AI ag
 
 ## Product Launch Demo
 
-![Product Launch Demo](docs/demo/launch-demo.gif)
-
-> Full 1080p WebM version for portfolio embeds: [`docs/demo/launch-demo.webm`](docs/demo/launch-demo.webm)
+[launch-demo.webm](https://github.com/user-attachments/assets/d73c1716-b501-48df-91b3-5d2ab384cc92)
 
 ---
 
