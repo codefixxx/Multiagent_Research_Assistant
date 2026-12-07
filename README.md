@@ -36,54 +36,11 @@ Built specifically to eliminate the critical failure modes of conventional AI ag
 
 ---
 
-## Visual Walkthrough & System Screenshots
+## Product Launch Demo
 
-### 1. Research Studio & Synthesized Dossier
-The full-scale desktop studio provides real-time progress milestones, quantitative evidence metrics (Grade A+ Factual Grounding, Source Accuracy, Topic Coverage), and an interactive markdown report with clickable citation badges.
+<video src="docs/demo/launch-demo.webm" controls muted loop playsinline width="100%"></video>
 
-![Dashboard Overview](docs/screenshots/01-dashboard-overview.png)
-
----
-
-### 2. Human-in-the-Loop (HITL) Plan Steering
-Between planning and deep execution, the orchestrator triggers an asynchronous supervisory gate. The worker yields without blocking server threads, allowing users to modify sub-questions, tune search queries, add guidance constraints, or approve execution.
-
-![Human-in-the-Loop Plan Steering](docs/screenshots/02-hitl-plan-steering.png)
-
----
-
-### 3. Claim-Level Citation Verification
-Clicking any `[cite_x]` tag opens an inspection popover verifying the exact empirical finding, source quote, and verified target URL, mathematically proving zero hallucinated citations.
-
-![Citation Popover Verification](docs/screenshots/03-citation-popover-verification.png)
-
----
-
-### 4. Multi-Format Report Export Engine
-Synthesized research dossiers can be exported with a single click to publication-ready PDF, Microsoft Word (DOCX), Markdown, or structured JSON.
-
-![Multi-Format Export Options](docs/screenshots/04-report-export-options.png)
-
----
-
-### 5. Distributed Observability & Execution Telemetry
-The slide-over activity drawer displays granular execution traces for every agent and worker node, tracking execution latency in milliseconds, token usage, cost attribution, and raw diagnostic payloads.
-
-![Observability Trace Drawer](docs/screenshots/05-observability-trace-drawer.png)
-
----
-
-### 6. Model Matrix Configuration & BYOK Security
-Users can select pre-tuned presets (*Fast & Economical* vs *Deep Synthesis*) or configure dedicated models per agent role (Planner, Researcher, Reviewer, Writer) across Google Gemini, Groq, OpenAI, and Anthropic with secure client-side API key management.
-
-![Model Matrix and BYOK Settings](docs/screenshots/06-byok-model-matrix.png)
-
----
-
-### 7. Deterministic Guardrails & Diagnostic Validation
-Strict Pydantic v2 schemas and input sanitizers catch format errors, rate limits, or injection attempts upfront with actionable mitigation suggestions rather than generic failures.
-
-![Guardrails and Diagnostics](docs/screenshots/07-guardrails-validation.png)
+> If your Markdown viewer does not render inline video, [open `docs/demo/launch-demo.webm`](docs/demo/launch-demo.webm) directly.
 
 ---
 
