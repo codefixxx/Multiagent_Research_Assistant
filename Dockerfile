@@ -43,9 +43,10 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 # Security: Create non-root unprivileged service user
 RUN groupadd -r appgroup && useradd -r -g appgroup -d /app -s /sbin/nologin appuser
 
-# Install runtime utilities (curl for container healthcheck)
+# Install runtime utilities (curl for container healthcheck, libatomic1 for Playwright's Node driver)
 RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
+    libatomic1 \
     && rm -rf /var/lib/apt/lists/*
 
 # Copy installed site-packages and binaries from builder stage
